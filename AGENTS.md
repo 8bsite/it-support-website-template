@@ -14,15 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:nav`: `.nav__menu` `.nav__overlay` `.nav__close`
-  - `section-script:plans`: `.plans-card` `.plans-count` `.plans-sum` `.plans-rate` `data-rate`
-  - `section-script:contact`: `.ct-form` `.ct-status` `data-done`
-  - `scene-script:inventory`: `.inv-item`
-  - `scene-script:offices`: `.off-stage` `.off-grid` `.off-frame`
-  - `scene-script:security`: `.sec-panel` `.sec-list`
-  - `scene-script:team`: `.person` `.person-text`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - The price card reads the rate from the data-rate attribute of .plans-rate, not from its text: change both the attribute and the visible £42, and the slider's min and max if your range differs; the script writes the total itself, always in pounds (currency GBP in section-script:plans), so change that code for another currency.
 - The phone number in the phone-line section has style="--len:13", the length of the number text including spaces: keep a value of the same length or update it, because it sizes the number to fill the width.
 - The wordmark is split into a bold "Quiet" and a regular "systems." in the nav, the overlay and the footer; keep the same two-part structure when you rename.
@@ -38,7 +30,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - See the offices we look after link in the first screen: now #offices; owner's target: keep it as an anchor.
 - The large phone number in the phone-line section and the phone links in the contact section and the footer: now tel: links to the demo number; owner's target: your own number in the tel: link and the visible text.
 - The audit form: now nothing is sent; the script checks the fields and shows a thank-you line; owner's target: a form service (Formspree, Netlify Forms) or your own endpoint, in the form action.
-- The form in `#contact` (fields `name`, `company`, `contact`, `size`, `message`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `company`, `contact`, `size`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Quiet Systems (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (10, Unsplash: offices 5, team 5): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
