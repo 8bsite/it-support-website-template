@@ -1,0 +1,33 @@
+/* section:contact: from the HTML version's <style data-8b-part="section:contact"> block */
+@layer template.sections {
+#contact { --ct-r: min(34vw, 44svh); position: relative; padding: 18svh var(--space-1) 16svh; overflow: clip; }
+#contact .ct-plan { position: absolute; inset: 0; pointer-events: none; }
+#contact .ct-ring { position: absolute; left: calc(30% - var(--ct-r)); top: calc(46% - var(--ct-r)); width: calc(var(--ct-r) * 2); height: calc(var(--ct-r) * 2); }
+#contact .ct-ring svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+#contact .ct-ring circle { fill: none; }
+#contact .ct-ring__outline { stroke: var(--color-6); stroke-width: 1; }
+#contact .ct-ring__arc { stroke: var(--color-5); stroke-width: 2; stroke-dasharray: 36.1 100; stroke-dashoffset: 41.67; }
+#contact .ct-hand { position: absolute; left: 30%; top: 46%; width: 120vmax; height: 1px; background: var(--color-6); transform-origin: 0 50%; transform: rotate(-20deg); }
+#contact .ct-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px 6vw; align-items: start; padding-left: 1.6vw; }
+#contact .ct-copy { display: flex; flex-direction: column; gap: 26px; }
+#contact .ct-copy .m-text-3 { max-width: 8em; }
+#contact .ct-copy > .m-text { max-width: 26em; color: var(--color-4); }
+#contact .ct-details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; margin-top: 2svh; }
+#contact .ct-details dd { margin: 4px 0 0; }
+#contact .ct-details .ct-phone { font-size: clamp(22px, 2vw, 30px); letter-spacing: -.02em; text-decoration: none; }
+#contact .ct-form { --card-cut: 40px; gap: 18px; padding: clamp(28px, 3vw, 44px); justify-content: flex-start; }
+#contact .ct-form .ct-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+#contact .ct-form .m-btn { align-self: flex-start; margin-top: 6px; }
+#contact .ct-status:empty { display: none; }
+@media (max-width: 860px) {
+  #contact .ct-grid { grid-template-columns: 1fr; padding-left: 0; }
+  #contact .ct-ring { left: calc(70% - var(--ct-r)); top: calc(18% - var(--ct-r)); }
+  #contact .ct-hand { left: 70%; top: 18%; }
+}
+@media (max-width: 760px) {
+  #contact { --ct-r: 62vw; padding: 13svh var(--space-1) 12svh; }
+  #contact .ct-details { grid-template-columns: 1fr; }
+  #contact .ct-form { --card-cut: 28px; padding: 26px 18px; }
+  #contact .ct-form .ct-pair { grid-template-columns: 1fr; }
+}
+}

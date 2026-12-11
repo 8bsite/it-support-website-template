@@ -1,0 +1,18 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #e3e3e7;
+  --color-2: #24262c;
+  --color-3: #f2f2f5;
+  --color-4: #595b63;
+  --color-5: #ca350d;
+  --color-6: #c2c3ca;
+  --color-7: #a7a9b1;
+  --color-8: #81838b;
+  --font-1: "Asta Sans", "Asta Sans Fallback", Arial, sans-serif;
+  --radius-1: 14px;
+  --radius-2: 999px;
+  --space-1: clamp(16px, 3.4vw, 56px);
+  --shadow-1: 0 1px 0 var(--color-6);
+}
+}

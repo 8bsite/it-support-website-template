@@ -1,0 +1,26 @@
+/* section:line: from the HTML version's <style data-8b-part="section:line"> block */
+@layer template.sections {
+#line { position: relative; padding: 18svh var(--space-1) 15svh; background: var(--color-2); color: var(--color-3); overflow-x: clip; }
+#line .rule { background: color-mix(in srgb, var(--color-3) 20%, transparent); }
+#line :focus-visible { outline-color: var(--color-3); }
+#line .line-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: end; padding-left: 1.6vw; }
+#line .line-head .m-text-3 { max-width: 12em; }
+#line .line-head .m-btn-3 { justify-self: start; }
+#line .line-number { display: inline-block; margin: 8svh 0 7svh; padding-left: 1.6vw; font-size: min(17vw, (100vw - 2 * var(--space-1) - 1.6vw) / (var(--len) * .49)); line-height: .92; letter-spacing: -.045em; white-space: nowrap; }
+#line .line-number .plus { width: .12em; height: .12em; margin-left: .08em; vertical-align: .62em; }
+#line .line-number .plus::before { top: calc(50% - 1px); height: 2px; }
+#line .line-number .plus::after { left: calc(50% - 1px); width: 2px; }
+#line .line-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+#line .line-fact { position: relative; padding: 22px 0 0 1.6vw; }
+#line .line-fact .rule { position: absolute; left: 0; right: 0; top: 0; }
+#line .line-fact .m-text { max-width: 22em; }
+#line .line-fact .m-text-7 { margin-bottom: 10px; }
+#line .line-mail { color: var(--color-3); }
+@media (max-width: 760px) {
+  #line { padding: 13svh var(--space-1) 12svh; }
+  #line .line-head { grid-template-columns: 1fr; gap: 20px; padding-left: 0; }
+  #line .line-number { padding-left: 0; font-size: min(17vw, (100vw - 2 * var(--space-1)) / (var(--len) * .49)); margin: 6svh 0 5svh; }
+  #line .line-facts { grid-template-columns: 1fr; gap: 26px; }
+  #line .line-fact { padding-left: 0; }
+}
+}

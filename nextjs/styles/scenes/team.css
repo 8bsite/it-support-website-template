@@ -1,0 +1,31 @@
+/* scene:team: from the HTML version's <style data-8b-part="scene:team"> block */
+@layer template.scenes {
+@keyframes team-frame-open { 0% { clip-path: polygon(0px 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0px); } }
+@media (min-width: 981px) {
+  [data-8b-live] #team .team-list { grid-template-columns: minmax(0, 1fr) minmax(0, .62fr); column-gap: 7vw; row-gap: 0; }
+  [data-8b-live] #team .person { display: contents; }
+  [data-8b-live] #team .person-text { grid-column: 1; min-height: 30svh; justify-content: center; padding: 28px 0 28px 1.6vw; border-top: 1px solid var(--color-6); }
+  [data-8b-live] #team .person:nth-child(1) .person-text { grid-row: 1; }
+  [data-8b-live] #team .person:nth-child(2) .person-text { grid-row: 2; }
+  [data-8b-live] #team .person:nth-child(3) .person-text { grid-row: 3; }
+  [data-8b-live] #team .person:nth-child(4) .person-text { grid-row: 4; }
+  [data-8b-live] #team .person:nth-child(5) .person-text { grid-row: 5; }
+  [data-8b-live] #team .person-frame { grid-column: 2; grid-row: 1 / span 5; position: sticky; top: 15svh; align-self: start; height: 70svh; aspect-ratio: auto; }
+  [data-8b-live] #team .person-name { font-size: clamp(30px, 3.4vw, 50px); color: var(--color-4); transition: color .35s ease; }
+  [data-8b-live] #team .person.is-active .person-name { color: var(--color-2); }
+  [data-8b-live] #team { timeline-scope: --team-t1, --team-t2, --team-t3, --team-t4; }
+  [data-8b-live] #team .team-list > li:nth-of-type(2) > .person-text { view-timeline: --team-t1 block; view-timeline-inset: 0; }
+  [data-8b-live] #team .team-list > li:nth-of-type(3) > .person-text { view-timeline: --team-t2 block; view-timeline-inset: 0; }
+  [data-8b-live] #team .team-list > li:nth-of-type(4) > .person-text { view-timeline: --team-t3 block; view-timeline-inset: 0; }
+  [data-8b-live] #team .team-list > li:nth-of-type(5) > .person-text { view-timeline: --team-t4 block; view-timeline-inset: 0; }
+  [data-8b-live] #team .team-list > li:is(:nth-of-type(2), :nth-of-type(3), :nth-of-type(4), :nth-of-type(5)) > .person-frame { animation-name: team-frame-open; animation-range: cover 28vh cover 52vh; animation-timing-function: linear; animation-fill-mode: both; }
+  [data-8b-live] #team .team-list > li:nth-of-type(2) > .person-frame { animation-timeline: --team-t1; }
+  [data-8b-live] #team .team-list > li:nth-of-type(3) > .person-frame { animation-timeline: --team-t2; }
+  [data-8b-live] #team .team-list > li:nth-of-type(4) > .person-frame { animation-timeline: --team-t3; }
+  [data-8b-live] #team .team-list > li:nth-of-type(5) > .person-frame { animation-timeline: --team-t4; }
+}
+@media (max-width: 980px) {
+  [data-8b-live] #team .team-list > li { view-timeline: --team-item block; view-timeline-inset: 0; }
+  [data-8b-live] #team .team-list > li > .person-frame { animation-name: team-frame-open; animation-timeline: --team-item; animation-range: cover 8vh cover 45vh; animation-timing-function: linear; animation-fill-mode: both; }
+}
+}

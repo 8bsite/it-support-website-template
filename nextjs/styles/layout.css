@@ -1,0 +1,10 @@
+/* layout: from the HTML version's <style data-8b-part="layout"> block */
+@layer template.layout {
+.wrap { padding-left: var(--space-1); padding-right: var(--space-1); }
+main > [data-8b-section] { overflow-x: clip; }
+.rule { display: block; height: 1px; border: 0; margin: 0; background: var(--color-6); transform-origin: 0 50%; }
+.plus { position: relative; display: inline-block; width: 14px; height: 14px; flex: none; }
+.plus::before, .plus::after { content: ""; position: absolute; background: var(--color-5); }
+.plus::before { left: 0; right: 0; top: 6px; height: 2px; }
+.plus::after { top: 0; bottom: 0; left: 6px; width: 2px; }
+}

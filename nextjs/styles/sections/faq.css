@@ -1,0 +1,26 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+#faq { padding: 16svh var(--space-1) 16svh; }
+#faq .faq-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 40px 6vw; align-items: start; padding-left: 1.6vw; }
+#faq .faq-head { display: flex; flex-direction: column; gap: 20px; }
+#faq .faq-head .m-text-3 { max-width: 9em; }
+#faq .faq-item { position: relative; }
+#faq .faq-item .rule { position: absolute; left: 0; right: 0; top: 0; }
+#faq summary { display: grid; grid-template-columns: minmax(0, 1fr) 20px; gap: 20px; align-items: center; padding: 22px 0; cursor: pointer; list-style: none; font-size: clamp(20px, 1.9vw, 28px); }
+#faq summary::-webkit-details-marker { display: none; }
+#faq summary .plus { width: 16px; height: 16px; transition: transform .35s cubic-bezier(.6, 0, .3, 1); }
+#faq summary .plus::before { top: 7px; }
+#faq summary .plus::after { left: 7px; }
+#faq details[open] summary .plus { transform: rotate(45deg); }
+#faq .faq-answer { max-width: 34em; padding: 0 40px 26px 0; color: var(--color-4); }
+@media (hover: hover) {
+  #faq summary:hover .plus { transform: rotate(90deg); }
+  #faq details[open] summary:hover .plus { transform: rotate(135deg); }
+}
+@media (max-width: 860px) {
+  #faq .faq-grid { grid-template-columns: 1fr; padding-left: 0; }
+}
+@media (max-width: 760px) {
+  #faq { padding: 12svh var(--space-1) 12svh; }
+}
+}

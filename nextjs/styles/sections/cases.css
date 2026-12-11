@@ -1,0 +1,20 @@
+/* section:cases: from the HTML version's <style data-8b-part="section:cases"> block */
+@layer template.sections {
+#cases { padding: 17svh var(--space-1) 16svh; background: var(--color-3); overflow-x: clip; }
+#cases .cases-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 21em); gap: 32px; align-items: end; padding-left: 1.6vw; margin-bottom: 8svh; }
+#cases .cases-head .m-text-3 { max-width: 10em; }
+#cases .cases-head .m-text { color: var(--color-4); }
+#cases .case { position: relative; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 24px 5vw; padding: 34px 0 52px 1.6vw; }
+#cases .case > .rule { position: absolute; left: 0; right: 0; top: 0; }
+#cases .case-meta { display: flex; flex-direction: column; gap: 10px; }
+#cases .case-body { display: flex; flex-direction: column; gap: 14px; }
+#cases .case-before { max-width: 34em; transform-origin: 0 100%; }
+#cases .case-before b { font-weight: 600; color: var(--color-2); margin-right: 6px; }
+#cases .case-since { max-width: 17em; }
+#cases .case-since .plus { margin-right: 14px; vertical-align: .18em; }
+@media (max-width: 760px) {
+  #cases { padding: 12svh var(--space-1) 11svh; }
+  #cases .cases-head { grid-template-columns: 1fr; gap: 16px; padding-left: 0; }
+  #cases .case { grid-template-columns: 1fr; gap: 18px; padding: 26px 0 38px; }
+}
+}

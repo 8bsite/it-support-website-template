@@ -1,0 +1,29 @@
+/* section:inventory: from the HTML version's <style data-8b-part="section:inventory"> block */
+@layer template.sections {
+#inventory { position: relative; padding: 20svh 0 16svh; overflow-x: clip; }
+#inventory::before { content: ""; position: absolute; left: var(--space-1); top: 0; bottom: 0; width: 1px; background: var(--color-6); }
+#inventory .inv-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 21em); gap: 32px; align-items: end; padding: 0 var(--space-1) 0 calc(var(--space-1) + 1.6vw); margin-bottom: 8svh; }
+#inventory .inv-head .m-text-3 { max-width: 10em; }
+#inventory .inv-head .m-text { color: var(--color-4); }
+#inventory .inv-list { padding: 0 var(--space-1); }
+#inventory .inv-item { position: relative; }
+#inventory .inv-item .rule { position: absolute; left: 0; right: 0; top: 0; }
+#inventory .inv-row { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; align-items: baseline; padding: 24px 0 26px 1.6vw; }
+#inventory .inv-row .m-text { color: var(--color-4); max-width: 29em; }
+#inventory .inv-list > li:last-child .inv-row { padding-bottom: 0; }
+@media (max-width: 760px) {
+  #inventory { padding: 14svh 0 12svh; }
+  #inventory .inv-head { grid-template-columns: 1fr; gap: 16px; padding-left: calc(var(--space-1) + 12px); }
+  #inventory .inv-row { grid-template-columns: 1fr; gap: 6px; padding: 18px 0 20px 12px; }
+}
+#inventory .inv-cta { grid-column: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: -12px; font-size: 14px; }
+@media (max-width: 760px) {
+  #inventory .inv-cta { grid-column: 1; margin-top: 0; gap: 10px 20px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #inventory .inv-head > * { animation: inventory-settle 1s cubic-bezier(.2, .7, .2, 1) .1s backwards; }
+  #inventory .inv-head > :nth-child(2) { animation-delay: .16s; }
+  #inventory .inv-head > :nth-child(3) { animation-delay: .22s; }
+}
+@keyframes inventory-settle { from { transform: translateX(48px); clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+}

@@ -1,0 +1,16 @@
+/* scene:contact: from the HTML version's <style data-8b-part="scene:contact"> block */
+@layer template.scenes {
+[data-8b-live] #contact .ct-ring__arc { stroke-dashoffset: 41.6667; }
+[data-8b-live] #contact { view-timeline: --contact-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #contact .ct-hand, [data-8b-live] #contact .ct-ring__arc { animation-timeline: --contact-t1; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #contact .ct-hand { animation-name: contact-span-ct-hand-rotate; transform: none; }
+[data-8b-live] #contact .ct-ring__arc { animation-name: contact-circle-ct-ring-arc-stroke-dasharray; }
+@keyframes contact-span-ct-hand-rotate { 0% { rotate: -150deg; } 100% { rotate: -20deg; } }
+@keyframes contact-circle-ct-ring-arc-stroke-dasharray { 0% { stroke-dasharray: 0, 100; } 100% { stroke-dasharray: 36.1111, 100; } }
+@media (min-width: 861px) {
+  [data-8b-live] #contact .ct-hand, [data-8b-live] #contact .ct-ring__arc { animation-range: cover 10vh cover 50%; }
+}
+@media (max-width: 860px) {
+  [data-8b-live] #contact .ct-hand, [data-8b-live] #contact .ct-ring__arc { animation-range: cover 10vh cover 88vh; }
+}
+}

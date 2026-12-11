@@ -1,0 +1,32 @@
+/* section:offices: from the HTML version's <style data-8b-part="section:offices"> block */
+@layer template.sections {
+#offices { position: relative; padding-top: 20svh; }
+#offices .off-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 21em); gap: 32px; align-items: end; padding: 0 var(--space-1) 0 calc(var(--space-1) + 1.6vw); }
+#offices .off-head .m-text-3 { max-width: 11em; }
+#offices .off-head .m-text { color: var(--color-4); }
+#offices .off-track { position: relative; height: 190svh; }
+#offices .off-stage { position: sticky; top: 0; height: 100svh; min-height: 620px; display: flex; align-items: center; padding: 0 var(--space-1); overflow: hidden; }
+#offices .off-grid { flex: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; transform-origin: 0 0; }
+#offices .off-cell { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+#offices .off-cell:first-child { grid-column: 1 / span 2; grid-row: 1 / span 2; }
+#offices .off-frame { position: relative; margin: 0; overflow: hidden; border-radius: var(--radius-1); background: var(--color-6); clip-path: polygon(26px 0%, 100% 0%, 100% 100%, 0% 100%, 0% 26px); aspect-ratio: 4 / 3; }
+#offices .off-cell:first-child .off-frame { flex: 1; aspect-ratio: auto; min-height: 0; }
+#offices .off-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#offices .off-caption { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; padding-left: 4px; }
+#offices .off-caption b { font-weight: 600; color: var(--color-2); }
+#offices .off-caption .off-change { grid-column: 1 / -1; color: var(--color-2); }
+@media (max-width: 1100px) and (min-width: 761px) {
+  #offices .off-caption { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  #offices { padding-top: 14svh; }
+  #offices .off-head { grid-template-columns: 1fr; gap: 16px; padding-left: calc(var(--space-1) + 12px); }
+  #offices .off-track { height: auto; }
+  #offices .off-stage { position: relative; height: auto; min-height: 0; padding: 7svh var(--space-1) 4svh; }
+  #offices .off-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 10px; }
+  #offices .off-cell:first-child { grid-column: 1 / -1; grid-row: auto; }
+  #offices .off-cell:first-child .off-frame { flex: none; aspect-ratio: 4 / 3; }
+  #offices .off-frame { clip-path: polygon(18px 0%, 100% 0%, 100% 100%, 0% 100%, 0% 18px); }
+  #offices .off-caption { grid-template-columns: 1fr; padding-left: 0; }
+}
+}

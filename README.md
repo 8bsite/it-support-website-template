@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my support firm: name, area, services, price per person and headcount range, hours, clients, team, how people book, legal name>. Replace the firm name, services, client offices, notes and team first. Change data-rate with the visible price and set the phone number's --len to its character count. Keep the ids, the listed classes, the gate script in the head, the data-8b-motion attributes and five team members; add no animation library. Never invent prices, clients or contacts; ask me.
 ```
 
-Using this IT support website template for Claude Code or Cursor goes fastest when the agent has the facts only the firm knows: services, area, hours, price per person and slider range, client names, team and legal name. The demo invents all of them, including the five offices, the three notes and the portraits. If you [vibe code the site](https://8b.com/templates/vibe-coding/), the agent should change data-rate with the visible price, keep the ids and the classes AGENTS.md lists, and ask before naming any client.
+Using this IT support website template for Claude Code or Cursor goes fastest when the agent has the facts only the firm knows: services, area, hours, price per person and slider range, client names, team and legal name. The demo invents all of them, including the five offices, the three notes and the portraits. If you vibe code the site from this [vibe coding landing page](https://8b.com/templates/vibe-coding/), the agent should change data-rate with the visible price, keep the ids and the classes AGENTS.md lists, and ask before naming any client.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=it-support-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -61,13 +61,13 @@ No agent? Click **[Use this template](https://github.com/new?template_name=it-su
 ## Questions
 
 **Does this IT company website design template include a price calculator?**  
-Yes. The price section has a slider for people in the office, from 3 to 60 and starting at 12, and a script multiplies it by the rate in data-rate to write the monthly total. Change data-rate together with the visible £42, and the slider's min and max if your range differs.
+Yes. The price section has a slider for people in the office, from 3 to 60 and starting at 12, and a script multiplies it by the rate in data-rate to write the monthly total. Change data-rate together with the visible £42, and the slider's min and max if your range differs. The nextjs folder in the repository is the same page as a [Next.js template](https://8b.com/templates/nextjs/) that ships its own README.md and AGENTS.md.
 
 **Does the free audit form send anything?**  
 No. The form has name, company, contact, office size and message fields; as shipped the script checks them and shows a thank-you line, and nothing leaves the page. Connect Formspree or Netlify Forms for real requests, or point the booking buttons at your Calendly or Cal.com page instead.
 
 **What happens in Firefox, with reduced motion or without JavaScript?**  
-Without CSS scroll-driven animations, Firefox today, or with reduced motion, the page shows its finished layout with ordinary scrolling and the team as a plain grid; the nav still hides on scroll, and Firefox still plays the heading's load-in. Without JavaScript the Menu, the slider total and the form stop; the [one-scroll page](https://8b.com/templates/one-page/) still reads.
+Without CSS scroll-driven animations, Firefox today, or with reduced motion, the page shows its finished layout with ordinary scrolling and the team as a plain grid; the nav still hides on scroll, and Firefox still plays the heading's load-in. Without JavaScript the Menu, the slider total and the form stop; the [plain one page website](https://8b.com/templates/one-page/) still reads.
 
 ## Is it the right base?
 
@@ -77,6 +77,15 @@ As an it company web template it suits a firm selling a calm, fixed monthly serv
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/it-support-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

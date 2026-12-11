@@ -1,0 +1,22 @@
+/* section:security: from the HTML version's <style data-8b-part="section:security"> block */
+@layer template.sections {
+#security { padding: 18svh var(--space-1) 10svh; }
+#security .sec-panel { --sec-cut: 96px; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 48px 6vw; padding: clamp(40px, 7vw, 104px) clamp(20px, 4vw, 64px) clamp(32px, 5vw, 72px); border-radius: 24px; background: var(--color-2); color: var(--color-3); clip-path: polygon(var(--sec-cut) 0, 100% 0, 100% 100%, 0 100%, 0 var(--sec-cut)); }
+#security .sec-head { display: flex; flex-direction: column; gap: 24px; align-self: start; }
+#security .sec-head .m-text-3 { max-width: 8em; }
+#security .sec-head .m-text { color: var(--color-7); max-width: 24em; }
+#security .sec-head .m-btn-3 { align-self: flex-start; }
+#security .sec-panel :focus-visible { outline-color: var(--color-3); }
+#security .sec-list { position: relative; }
+#security .sec-item { position: relative; display: grid; gap: 8px; padding: 22px 0 24px; background: var(--color-2); border-top: 1px solid color-mix(in srgb, var(--color-3) 20%, transparent); }
+#security .sec-item:last-child { padding-bottom: 0; }
+#security .sec-item .m-text-7 { max-width: 30em; }
+#security .sec-name .plus { margin-right: 14px; vertical-align: .18em; }
+@media (max-width: 900px) {
+  #security .sec-panel { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  #security { padding: 12svh 10px 6svh; }
+  #security .sec-panel { --sec-cut: 44px; padding: 56px 20px 28px; border-radius: 18px; }
+}
+}

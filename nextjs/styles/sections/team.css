@@ -1,0 +1,23 @@
+/* section:team: from the HTML version's <style data-8b-part="section:team"> block */
+@layer template.sections {
+#team { padding: 18svh var(--space-1) 14svh; }
+#team .team-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 21em); gap: 32px; align-items: end; padding-left: 1.6vw; margin-bottom: 8svh; }
+#team .team-head .m-text-3 { max-width: 10em; }
+#team .team-head .m-text { color: var(--color-4); }
+#team .team-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+#team .person { display: flex; flex-direction: column; gap: 14px; }
+#team .person-frame { position: relative; margin: 0; overflow: hidden; aspect-ratio: 3 / 4; border-radius: var(--radius-1); background: var(--color-6); clip-path: polygon(26px 0%, 100% 0%, 100% 100%, 0% 100%, 0% 26px); }
+#team .person-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#team .person-text { display: flex; flex-direction: column; gap: 6px; }
+#team .person-name { font-size: clamp(20px, 1.9vw, 28px); }
+@media (max-width: 980px) and (min-width: 761px) {
+  #team .team-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  #team { padding: 12svh var(--space-1) 11svh; }
+  #team .team-head { grid-template-columns: 1fr; gap: 16px; padding-left: 0; margin-bottom: 5svh; }
+  #team .team-list { grid-template-columns: 1fr; gap: 0; }
+  #team .person { display: grid; grid-template-columns: 36% minmax(0, 1fr); gap: 16px; align-items: end; padding: 14px 0; border-top: 1px solid var(--color-6); }
+  #team .person-frame { clip-path: polygon(16px 0%, 100% 0%, 100% 100%, 0% 100%, 0% 16px); }
+}
+}
