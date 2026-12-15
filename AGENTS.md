@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - The price card reads the rate from the data-rate attribute of .plans-rate, not from its text: change both the attribute and the visible £42, and the slider's min and max if your range differs; the script writes the total itself, always in pounds (currency GBP in section-script:plans), so change that code for another currency.
 - The phone number in the phone-line section has style="--len:13", the length of the number text including spaces: keep a value of the same length or update it, because it sizes the number to fill the width.
 - The wordmark is split into a bold "Quiet" and a regular "systems." in the nav, the overlay and the footer; keep the same two-part structure when you rename.
@@ -55,8 +55,8 @@ All demo text, never to be invented:
 - The audit form sends nothing: it validates and shows a thank-you line only.
 - The headings, hairlines and the price card are revealed once they reach the screen, so a very fast scroll past them shows them half-open for a moment.
 - The offices section holds its photo stage in place (CSS sticky) for about 0.9 of a screen on wide screens and the team section holds a portrait beside five tall name rows, which feels long on a short laptop screen.
-- Without CSS scroll-driven animation support (Firefox today) or with reduced motion, the scroll motion and the smooth wheel are off and every section shows its finished layout: the team is a plain grid of five portraits, and on wide screens the offices stage still stays in place for about 0.9 of a screen with nothing moving. The first screen's load-in still plays in Firefox, not with reduced motion.
+- Without CSS scroll-driven animation support (older browsers) or with reduced motion, the scroll motion and the smooth wheel are off and every section shows its finished layout: the team is a plain grid of five portraits, and on wide screens the offices stage still stays in place for about 0.9 of a screen with nothing moving. The first screen's load-in still plays in older browsers, not with reduced motion.
 - The nav hide-on-scroll and the hover effects keep running with reduced motion.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Quiet Systems left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Quiet Systems left only in class names.
